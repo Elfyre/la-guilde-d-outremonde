@@ -38,6 +38,11 @@
         href="../css/main.css"
     >
 
+    <script
+        src="../js/planning-affichage.js"
+        defer
+    ></script>
+
 </head>
 
 
@@ -97,8 +102,8 @@
 
 
             <p class="planning-semaine"
-                data-date-debut="2026-12-07">
-                Semaine du 7 Décembre au 13 Décembre
+                id="planning-semaine-titre">
+                Chargement du planning…
             </p>
 
 
@@ -109,11 +114,453 @@
         </header>
 
 
-        <!-- =========================
-             PLANNING DE LA SEMAINE
+        <!-- Chaque section correspond à une semaine complète. Le script affiche automatiquement la bonne semaine. -->
+        <div id="semaines-planning">
+            <!-- =========================
+                 PLANNING DE LA SEMAINE 1
+            ========================= -->
+
+            <section class="planning" data-date-debut="2026-12-14">
+
+
+                <!-- =====================
+                     LUNDI
+                ===================== -->
+
+                <div class="mission transition-douce">
+
+                    <h2>
+                        🔮 Lundi
+                    </h2>
+
+
+                    <!-- CRÉNEAU 08H -->
+
+                    <div class="creneau creneau-8"
+                        data-type="youtube"
+                        data-heure="08:00">
+
+                        <p>
+                            8H<br>
+                            Un coup du sort ! 🎲
+                        </p>
+
+
+                        <a
+                            href="https://youtu.be/3Mf5lV3QoCM"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/aventures/command&conquer.png"
+                                alt="Command & Conquer"
+                            >
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- CRÉNEAU 18H -->
+
+                    <div class="creneau creneau-18"
+                        data-type="youtube"
+                        data-heure="18:00">
+
+                        <p>
+                            18H<br>
+                            La chasseresse ! 🏹
+                        </p>
+
+
+                        <a
+                            href="https://youtu.be/5gusttYmcQA"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/aventures/enshrouded.png"
+                                alt="Enshrouded"
+                            >
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =====================
+                     MARDI
+                ===================== -->
+
+                <div class="mission transition-douce">
+
+                    <h2>
+                        🗡️ Mardi
+                    </h2>
+
+
+                    <!-- CRÉNEAU 08H -->
+
+                    <div class="creneau creneau-8"
+                        data-type="youtube"
+                        data-heure="08:00">
+
+                        <p>
+                            8H<br>
+                            Attaque surprise ! 💥
+                        </p>
+
+
+                        <a
+                            href="https://youtu.be/rKvQbZkkd9I"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/aventures/command&conquer.png"
+                                alt="Command & Conquer"
+                            >
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =====================
+                    MERCREDI
+                ===================== -->
+
+                <div class="mission transition-douce">
+
+                    <h2>
+                        ☠️ Mercredi
+                    </h2>
+
+
+                    <!-- LE MERCREDI CHAOS — 08H -->
+
+                    <div class="creneau creneau-8"
+                        data-type="youtube"
+                        data-heure="08:00">
+
+                        <p>
+                            8H<br>
+                            Sans issue ! 🚧 | Ghost Recon Breakpoint
+                        </p>
+
+
+                        <a
+                            href="https://youtu.be/x5PTXVamelk"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/lmc.png"
+                                alt="Le Mercredi Chaos"
+                            >
+
+                        </a>
+
+                    </div>
+
+                    <!-- LIVE — 21H -->
+
+                    <div class="creneau creneau-21"
+                        data-type="twitch"
+                        data-heure="21:00"
+                        data-image="../images/aventures/dying-light2.png">
+
+                        <p>
+                            21H-00H<br>
+                            Dying Light 2 : Stay Human
+                        </p>
+
+
+                        <a
+                            href="https://www.twitch.tv/mk666xxx"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/twitch.png"
+                                alt="Twitch"
+                            >
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =====================
+                    JEUDI
+                ===================== -->
+
+                <div class="mission transition-douce">
+
+                    <h2>
+                        🕯️ Jeudi
+                    </h2>
+
+
+                    <!-- CRÉNEAU 08H -->
+
+                    <div class="creneau creneau-8"
+                        data-type="youtube"
+                        data-heure="08:00">
+
+                        <p>
+                            8H<br>
+                            Première rencontre avec le Tyran ! 😱
+                        </p>
+
+
+                        <a
+                            href="https://youtu.be/n41gI6nY9v0"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/aventures/re0.png"
+                                alt="Resident Evil 0"
+                            >   
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =====================
+                     VENDREDI
+                ===================== -->
+
+                <div class="mission transition-douce">
+
+                    <h2>
+                        👁️ Vendredi
+                    </h2>
+
+
+                    <!-- CRÉNEAU 08H -->
+
+                    <div class="creneau creneau-8"
+                        data-type="youtube"
+                        data-heure="08:00">
+
+                        <p>
+                            8H<br>
+                            On a retrouvé Billy ! 🎉
+                        </p>
+
+
+                        <a
+                            href="https://youtu.be/VUd9uAMaViA"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/aventures/re0.png"
+                                alt="Resident Evil 0"
+                            >
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- CRÉNEAU 18H -->
+
+                    <div class="creneau creneau-18"
+                        data-type="youtube"
+                        data-heure="18:00">
+
+                        <p>
+                            18H<br>
+                            Balthazar 🧙
+                        </p>
+
+
+                        <a
+                            href="https://youtu.be/06PS15U6p5c"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/aventures/enshrouded.png"
+                                alt="Enshrouded"
+                            >
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =====================
+                     SAMEDI
+                ===================== -->
+
+                <div class="mission transition-douce">
+
+                    <h2>
+                        ⚰️ Samedi
+                    </h2>
+
+
+                    <!-- REPOS DES BRAVES -->
+
+                    <div class="creneau creneau-repos">
+
+                        <p>
+                            Repos des braves 💤
+                        </p>
+
+
+                        <img
+                            src="../images/repos-des-braves.jpg"
+                            alt="Repos des braves"
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =====================
+                        DIMANCHE
+                ===================== -->
+
+                <div class="mission transition-douce">
+
+                    <h2>
+                        🦴 Dimanche
+                    </h2>
+
+
+                    <!-- CRÉNEAU 1 -->
+
+                    <div class="creneau creneau-8"
+                        data-type="youtube"
+                        data-heure="08:00"
+                        data-image="../images/aventures/dune.png">
+                        <p>
+                            8H<br>
+                            📽️ Replay Live <em>Dimanche 13/12</em>
+                        </p>
+
+                        <a
+                            href="https://www.youtube.com/playlist?list=PLMMGpitPmXpA"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/rediff.png"
+                                alt="Rediff"
+                            >
+
+                        </a>
+
+                    </div>
+              
+                    <!-- CRÉNEAU 2 -->
+
+                    <div class="creneau creneau-18"
+                        data-type="youtube"
+                        data-heure="18:00"
+                        data-image="../images/aventures/dying-light2.png">
+
+                        <p>
+                            18H<br>
+                            📽️ Replay Live <em>Mercredi 16/12</em>
+                        </p>
+
+                        <a
+                            href="https://www.youtube.com/playlist?list=PLJgo2nHS9Nj4"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/rediff.png"
+                                alt="Rediff"
+                            >
+
+                        </a>
+
+                    </div>
+                
+                    <!-- CRÉNEAU 3 -->
+
+                    <div class="creneau creneau-21"
+                        data-type="twitch"
+                        data-heure="21:00"
+                        data-image="../images/aventures/dune.png">
+
+                        <p>
+                            21h-00h<br>
+                            Dune : Awakening
+                        </p>
+
+                        <a
+                            href="https://www.twitch.tv/mk666xxx"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/twitch.png"
+                                alt="Twitch"
+                            >
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+       <!-- =========================
+             PLANNING DE LA SEMAINE 2
         ========================= -->
 
-        <section class="planning">
+        <section class="planning" data-date-debut="2026-12-21" hidden>
 
 
             <!-- =====================
@@ -135,12 +582,12 @@
 
                     <p>
                         8H<br>
-                        Infiltré ! 🕵️
+                        
                     </p>
 
 
                     <a
-                        href="https://youtu.be/6-MIiIqMKVQ"
+                        href="#"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="image-planning"
@@ -164,12 +611,12 @@
 
                     <p>
                         18H<br>
-                        La Tour des Anciens 🔍
+                        #
                     </p>
 
 
                     <a
-                        href="https://youtu.be/cK7Mr71EenU"
+                        href="#"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="image-planning"
@@ -207,12 +654,12 @@
 
                     <p>
                         8H<br>
-                        Promenons-nous dans les bois ! 🌲
+                        
                     </p>
 
 
                     <a
-                        href="https://youtu.be/V6yz34QkSSc"
+                        href="#"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="image-planning"
@@ -250,7 +697,7 @@
 
                     <p>
                         8H<br>
-                        Really Illegal Golf (Démo)
+                        Touché, coulé 💥 | S.O.N.A.R. (Démo)
                     </p>
 
 
@@ -322,12 +769,12 @@
 
                     <p>
                         8H<br>
-                        Le dissolvant ! 🧪 
+                        
                     </p>
 
 
                     <a
-                        href="https://youtu.be/ttV28tZQBG0"
+                        href="#"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="image-planning"
@@ -365,12 +812,12 @@
 
                     <p>
                         8H<br>
-                        Oups, plus de bobine ! 🖨️
+                        
                     </p>
 
 
                     <a
-                        href="https://youtu.be/2515MmAZSmg"
+                        href="#"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="image-planning"
@@ -394,12 +841,12 @@
 
                     <p>
                         18H<br>
-                        L'étincelle ✨
+                        
                     </p>
 
 
                     <a
-                        href="https://youtu.be/P4vHwxej7VI"
+                        href="#"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="image-planning"
@@ -468,7 +915,7 @@
                     data-image="../images/aventures/dune.png">
                     <p>
                         8H<br>
-                        📽️ Replay Live <em>Dimanche 06/12</em>
+                        📽️ Replay Live <em>Dimanche 20/12</em>
                     </p>
 
                     <a
@@ -496,7 +943,7 @@
 
                     <p>
                         18H<br>
-                        📽️ Replay Live <em>Mercredi 09/12</em>
+                        📽️ Replay Live <em>Mercredi 23/12</em>
                     </p>
 
                     <a
@@ -514,29 +961,82 @@
                     </a>
 
                 </div>
-                
-                <!-- CRÉNEAU 3 -->
 
-                <div class="creneau creneau-21"
-                    data-type="twitch"
-                    data-heure="21:00"
-                    data-image="../images/aventures/dune.png">
+            </div>
+
+        </section>
+
+
+
+       <!-- =========================
+             PLANNING DE LA SEMAINE 3
+        ========================= -->
+
+        <section class="planning" data-date-debut="2026-12-28" hidden>
+
+
+            <!-- =====================
+                 LUNDI
+            ===================== -->
+
+            <div class="mission transition-douce">
+
+                <h2>
+                    🔮 Lundi
+                </h2>
+
+
+                <!-- CRÉNEAU 08H -->
+
+                <div class="creneau creneau-8"
+                    data-type="youtube"
+                    data-heure="08:00">
 
                     <p>
-                        21h-00h<br>
-                        Dune : Awakening
+                        8H<br>
+                        test 2
                     </p>
 
+
                     <a
-                        href="https://www.twitch.tv/mk666xxx"
+                        href="#"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="image-planning"
                     >
 
                         <img
-                            src="../images/twitch.png"
-                            alt="Twitch"
+                            src="../images/aventures/command&conquer.png"
+                            alt="Command & Conquer"
+                        >
+
+                    </a>
+
+                </div>
+
+
+                <!-- CRÉNEAU 18H -->
+
+                <div class="creneau creneau-18"
+                    data-type="youtube"
+                    data-heure="18:00">
+
+                    <p>
+                        18H<br>
+                        
+                    </p>
+
+
+                    <a
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="image-planning"
+                    >
+
+                        <img
+                            src="../images/aventures/enshrouded.png"
+                            alt="Enshrouded"
                         >
 
                     </a>
@@ -545,30 +1045,305 @@
 
             </div>
 
-            <!-- =========================================================
-                DONNÉES POUR LE JAVASCRIPT UNIQUEMENT
-            ========================================================= -->
 
-            <script type="application/json" id="planning-js">
-                {
-                    "prochaineVideo": {
-                        "date": "2026-12-14",
-                        "heure": "08:00",
-                        "titre": "",
-                        "image": "../images/aventures/command&conquer.png"
-                    },
 
-                    "prochainLive": {
-                        "date": "2026-12-16",
-                        "heure": "21:00",
-                        "titre": "Dying Light 2 : Stay Human",
-                        "image": "../images/aventures/dying-light2.png"
-                    }
-                }
-            </script>
+            <!-- =====================
+                 MARDI
+            ===================== -->
+
+            <div class="mission transition-douce">
+
+                <h2>
+                    🗡️ Mardi
+                </h2>
+
+
+                <!-- CRÉNEAU 08H -->
+
+                <div class="creneau creneau-8"
+                    data-type="youtube"
+                    data-heure="08:00">
+
+                    <p>
+                        8H<br>
+                        
+                    </p>
+
+
+                    <a
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="image-planning"
+                    >
+
+                        <img
+                            src="../images/aventures/command&conquer.png"
+                            alt="Command & Conquer"
+                        >
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =====================
+                 MERCREDI
+            ===================== -->
+
+            <div class="mission transition-douce">
+
+                <h2>
+                    ☠️ Mercredi
+                </h2>
+
+
+                <!-- LE MERCREDI CHAOS — 08H -->
+
+                <div class="creneau creneau-8"
+                    data-type="youtube"
+                    data-heure="08:00">
+
+                    <p>
+                        8H<br>
+                        
+                    </p>
+
+
+                    <a
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="image-planning"
+                    >
+
+                        <img
+                            src="../images/lmc.png"
+                            alt="Le Mercredi Chaos"
+                        >
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =====================
+                 JEUDI
+            ===================== -->
+
+            <div class="mission transition-douce">
+
+                <h2>
+                    🕯️ Jeudi
+                </h2>
+
+
+                <!-- CRÉNEAU 08H -->
+
+                <div class="creneau creneau-8"
+                    data-type="youtube"
+                    data-heure="08:00">
+
+                    <p>
+                        8H<br>
+                        
+                    </p>
+
+
+                    <a
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="image-planning"
+                    >
+
+                        <img
+                            src="../images/aventures/re0.png"
+                            alt="Resident Evil 0"
+                        >
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =====================
+                 VENDREDI
+            ===================== -->
+
+            <div class="mission transition-douce">
+
+                <h2>
+                    👁️ Vendredi
+                </h2>
+
+
+                <!-- CRÉNEAU 08H -->
+
+                <div class="creneau creneau-8"
+                    data-type="youtube"
+                    data-heure="08:00">
+
+                    <p>
+                        8H<br>
+                        
+                    </p>
+
+
+                    <a
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="image-planning"
+                    >
+
+                        <img
+                            src="../images/aventures/re0.png"
+                            alt="Resident Evil 0"
+                        >
+
+                    </a>
+
+                </div>
+
+
+                <!-- CRÉNEAU 18H -->
+
+                <div class="creneau creneau-18"
+                    data-type="youtube"
+                    data-heure="18:00">
+
+                    <p>
+                        18H<br>
+                        
+                    </p>
+
+
+                    <a
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="image-planning"
+                    >
+
+                        <img
+                            src="../images/aventures/enshrouded.png"
+                            alt="Enshrouded"
+                        >
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =====================
+                 SAMEDI
+            ===================== -->
+
+            <div class="mission transition-douce">
+
+                <h2>
+                    ⚰️ Samedi
+                </h2>
+
+
+                <!-- REPOS DES BRAVES -->
+
+                <div class="creneau creneau-repos">
+
+                    <p>
+                        Repos des braves 💤
+                    </p>
+
+
+                    <img
+                        src="../images/repos-des-braves.jpg"
+                        alt="Repos des braves"
+                    >
+
+                </div>
+
+            </div>
+
+
+                <!-- =====================
+                        DIMANCHE
+                ===================== -->
+
+                <div class="mission transition-douce">
+
+                    <h2>
+                        🦴 Dimanche
+                    </h2>
+                
+                    <!-- CRÉNEAU 3 -->
+
+                    <div class="creneau creneau-21"
+                        data-type="twitch"
+                        data-heure="21:00"
+                        data-image="../images/aventures/dune.png">
+
+                        <p>
+                            21h-00h<br>
+                            Dune : Awakening
+                        </p>
+
+                        <a
+                            href="https://www.twitch.tv/mk666xxx"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="image-planning"
+                        >
+
+                            <img
+                                src="../images/twitch.png"
+                                alt="Twitch"
+                            >
+
+                        </a>
+
+                    </div>
+
+                </div>
+
 
         </section>
 
+        </div>
+
+        <!-- =========================================================
+            DONNÉES POUR LE JAVASCRIPT UNIQUEMENT
+        ========================================================= -->
+
+        <script type="application/json" id="planning-js">
+            {
+                "prochaineVideo": {
+                    "date": "2027-01-04",
+                    "heure": "08:00",
+                    "titre": "",
+                    "image": "../images/aventures/command&conquer.png"
+                },
+
+                "prochainLive": {
+                    "date": "2027-01-06",
+                    "heure": "21:00",
+                    "titre": "Dying Light 2 : Stay Human",
+                    "image": "../images/aventures/dying-light2.png"
+                }
+            }
+        </script>
 
     </main>
 
