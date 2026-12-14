@@ -73,146 +73,62 @@ async function chargerPlanning() {
 
 
         /* =========================
-           DATE DE DÉBUT DE LA SEMAINE
+           RÉCUPÉRER TOUTES LES SEMAINES
         ========================= */
 
-        const elementSemaine =
-            planning.querySelector(
-                ".planning-semaine[data-date-debut]"
+        const semaines =
+            planning.querySelectorAll(
+                ".planning[data-date-debut]"
             );
 
-
-        if (!elementSemaine) {
-
+        if (!semaines.length) {
             throw new Error(
-                "La date de début du planning est introuvable."
+                "Aucune semaine de planning n'a été trouvée."
             );
-
         }
 
-
-        const dateDebut =
-            elementSemaine.dataset.dateDebut;
-
-
-        /* =========================
-           RÉCUPÉRER LES MISSIONS
-        ========================= */
-
-        const missions =
-            planning.querySelectorAll(
-                ".mission"
-            );
-
-
         const videos = [];
-
         const lives = [];
 
+        semaines.forEach((semaine) => {
 
-        missions.forEach(
-            (mission) => {
+            const dateDebut = semaine.dataset.dateDebut;
+            const missions = semaine.querySelectorAll(".mission");
 
-                const titreJour =
-                    mission.querySelector("h2");
+            missions.forEach((mission) => {
 
+                const titreJour = mission.querySelector("h2");
+                if (!titreJour) return;
 
-                if (!titreJour) {
+                const jour = obtenirNumeroJour(titreJour.textContent);
+                if (jour === null) return;
 
-                    return;
-
-                }
-
-
-                const jour =
-                    obtenirNumeroJour(
-                        titreJour.textContent
-                    );
-
-
-                if (jour === null) {
-
-                    return;
-
-                }
-
-
-                /* =========================
-                   CRÉNEAUX
-                ========================= */
-
-                const creneaux =
-                    mission.querySelectorAll(
-                        ".creneau[data-heure]"
-                    );
-
-
-                creneaux.forEach(
-                    (creneau) => {
-
-                        const heure =
-                            creneau.dataset.heure;
-
-
-                        const date =
-                            creerDate(
-                                dateDebut,
-                                jour,
-                                heure
-                            );
-
-
-                        const type =
-                            creneau.dataset.type;
-
-
-                        const activite = {
-
-                            date: date,
-
-                            titre:
-                                obtenirTitre(
-                                    creneau
-                                ),
-
-                            image:
-                                type === "twitch"
-                                    ? obtenirImageLive(
-                                        creneau
-                                    )
-                                    : obtenirImage(
-                                        creneau
-                                    )
-
-                        };
-
-
-                        if (
-                            type === "youtube"
-                        ) {
-
-                            videos.push(
-                                activite
-                            );
-
-                        }
-
-
-                        if (
-                            type === "twitch"
-                        ) {
-
-                            lives.push(
-                                activite
-                            );
-
-                        }
-
-                    }
+                const creneaux = mission.querySelectorAll(
+                    ".creneau[data-heure]"
                 );
 
-            }
-        );
+                creneaux.forEach((creneau) => {
+
+                    const heure = creneau.dataset.heure;
+                    const date = creerDate(dateDebut, jour, heure);
+                    const type = creneau.dataset.type;
+
+                    const activite = {
+                        date: date,
+                        titre: obtenirTitre(creneau),
+                        image: type === "twitch"
+                            ? obtenirImageLive(creneau)
+                            : obtenirImage(creneau)
+                    };
+
+                    if (type === "youtube") videos.push(activite);
+                    if (type === "twitch") lives.push(activite);
+
+                });
+
+            });
+
+        });
 
 
         /* =====================================================
