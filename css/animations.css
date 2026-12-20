@@ -98,17 +98,17 @@
 
     0%,
     100% {
-
-        transform:
-            scale(1);
-
+        box-shadow:
+            0 0 3px var(--lueur-accent-legere),
+            0 0 5px rgba(var(--accent-rgb), 0.15);
+        filter: brightness(1);
     }
 
     50% {
-
-        transform:
-            scale(1.04);
-
+        box-shadow:
+            0 0 15px var(--lueur-accent-legere),
+            0 0 28px rgba(var(--accent-rgb), 0.35);
+        filter: brightness(1.18);
     }
 
 }

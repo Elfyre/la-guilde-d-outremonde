@@ -453,7 +453,8 @@
    SURVOL IMAGE
    ========================================================= */
 
-.image-planning:hover img {
+.image-planning:hover img,
+.image-planning:hover video  {
 
     transform:
         scale(1.06);
@@ -476,20 +477,22 @@
     grid-row:
         2 / 6;
 
+    min-width:
+        0;
+
     min-height:
         0;
 
     display:
-        grid;
+        flex;
 
-    grid-template-rows:
-        auto
-        minmax(0, 1fr);
+    flex-direction:
+        column;
+
+    justify-content:
+        center;
 
     align-items:
-        start;
-
-    justify-items:
         center;
 
     gap:
@@ -516,6 +519,9 @@
     padding:
         0;
 
+    color:
+        var(--texte-secondaire);
+
     font-size:
         14px;
 
@@ -532,14 +538,18 @@
         1px 1px 2px
         var(--ombre-forte);
 
+    flex:
+        0 0 auto;
+
 }
 
 
 /* =========================================================
-   IMAGE DU REPOS
+   IMAGE / VIDÉO DU REPOS
    ========================================================= */
 
-.creneau-repos > img {
+.creneau-repos > img,
+.creneau-repos > video {
 
     display:
         block;
@@ -557,7 +567,7 @@
         100%;
 
     margin:
-        auto;
+        0;
 
     padding:
         0;
@@ -566,7 +576,10 @@
         contain;
 
     object-position:
-        center center;
+        center;
+
+    flex:
+        0 1 auto;
 
     filter:
         drop-shadow(
