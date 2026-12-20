@@ -1032,7 +1032,8 @@
 @media (prefers-reduced-motion: reduce) {
 
     .mission,
-    .image-planning img {
+    .image-planning img,
+    .image-planning video {
         transition-duration: 0.01ms;
     }
 
